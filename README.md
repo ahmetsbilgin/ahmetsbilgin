@@ -6,7 +6,7 @@ Before this, eight years founding and building FinBrain, an alternative data pla
 
 ## Now
 
-Measuring how well NautilusTrader's queue-position rule for L2 data tracks the real queue, using recorded Kraken order-level data, written in Rust. Recording Kraken L3 data for research on queue position.
+Fixing how NautilusTrader's Databento adapter handles modified CME orders, written in Rust, so that orders which lose their priority move to the back of the queue in the L3 book. The fix is in review as [#6016](https://github.com/nautechsystems/nautilus_trader/pull/6016). Recording Kraken L3 data for research on queue position.
 
 ## Open source
 
