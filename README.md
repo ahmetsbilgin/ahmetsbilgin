@@ -4,10 +4,6 @@ Quantitative developer in London, working on market data, trading systems and ma
 
 Before this, eight years founding and building FinBrain, an alternative data platform used in research by quantitative funds. MSc Quantitative Finance with Data Science (Distinction), Birkbeck, University of London.
 
-## Now
-
-Recording Kraken L3 data for research on queue position.
-
 ## Open source
 
 **[NautilusTrader](https://github.com/nautechsystems/nautilus_trader)**, an open-source trading engine with a Rust core. I look for places where its order book differs from the exchange's own queue. The Kraken bugs came from checking the book against the exchange's checksums on feeds I recorded, and the CME one from checking it against the exchange's fills.
