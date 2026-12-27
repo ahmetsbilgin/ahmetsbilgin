@@ -16,8 +16,13 @@ Before this, eight years founding and building FinBrain, an alternative data pla
 
 [Does Regime Awareness Survive Adverse Selection? Optimal Quoting in Simulation and Against Recorded Trades](https://ssrn.com/abstract=7534398). A working paper on market making under realistic fills, tested against 1.24 billion recorded trades. Presented as a poster at the CFM-Imperial workshop, Imperial College London, November 2026.
 
-## Also
+## Earlier work
 
-[finbrain-python](https://github.com/ahmetsbilgin/finbrain-python) and [finbrain-mcp](https://github.com/ahmetsbilgin/finbrain-mcp), the Python SDK and MCP server for the FinBrain alternative data API.
+**FinBrain** (2018 to 2026), an alternative data platform I founded and led. It had eight institutional datasets with more than 10 million records and up to 20 years of history, collected mostly from US government systems and kept as point-in-time records, so that backtests do not look ahead. The pipelines were in Python on AWS. The API closed in December 2026, and two public packages remain for reference.
+
+- [finbrain-python](https://github.com/ahmetsbilgin/finbrain-python). The Python SDK, with sync and async clients, automatic retries and results as pandas DataFrames. Tested in CI and released to [PyPI](https://pypi.org/project/finbrain-python/) from Git tags.
+- [finbrain-mcp](https://github.com/ahmetsbilgin/finbrain-mcp). An MCP server that gave AI agents access to the same data through 33 tools, built on the SDK. Tested in CI on Python 3.10 to 3.14 and released to [PyPI](https://pypi.org/project/finbrain-mcp/) the same way.
+
+Also at FinBrain, automated trading systems for US equities and for crypto grid trading, licensed to clients from more than 15 countries.
 
 [LinkedIn](https://www.linkedin.com/in/ahmetsbilgin/)
