@@ -1,6 +1,6 @@
 # Ahmet Salim Bilgin
 
-Quantitative developer in London, working on market data, trading systems and market microstructure research.
+Quantitative developer in London, working on market data, trading systems and market microstructure research. I like building things end to end, from collecting the data and checking it against its source to the tools people use it through. Mostly in Python, and in Rust for NautilusTrader.
 
 Before this, eight years founding and building FinBrain, an alternative data platform used in research by quantitative funds.
 
@@ -14,7 +14,7 @@ Before this, eight years founding and building FinBrain, an alternative data pla
 
 ## Research
 
-[Does Regime Awareness Survive Adverse Selection? Optimal Quoting in Simulation and Against Recorded Trades](https://ssrn.com/abstract=7534398). A working paper on market making under realistic fills, tested against 1.24 billion recorded trades. Presented as a poster at the CFM-Imperial workshop, Imperial College London, November 2026.
+[Does Regime Awareness Survive Adverse Selection? Optimal Quoting in Simulation and Against Recorded Trades](https://ssrn.com/abstract=7534398). A working paper on market making under realistic fills, tested against 1.24 billion recorded trades. The edge seen in simulation disappeared once fills came from recorded trades, a loss traced to adverse selection rather than latency. Presented as a poster at the CFM-Imperial workshop, Imperial College London, November 2026.
 
 ## Earlier work
 
