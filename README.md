@@ -2,7 +2,7 @@
 
 Quantitative developer in London, working on market data, trading systems and market microstructure research.
 
-Before this, eight years founding and building FinBrain, an alternative data platform used in research by quantitative funds. MSc Quantitative Finance with Data Science (Distinction), Birkbeck, University of London.
+Before this, eight years founding and building FinBrain, an alternative data platform used in research by quantitative funds.
 
 ## Open source
 
@@ -24,5 +24,10 @@ Before this, eight years founding and building FinBrain, an alternative data pla
 - [finbrain-mcp](https://github.com/ahmetsbilgin/finbrain-mcp). An MCP server that gave AI agents access to the same data through 33 tools, built on the SDK. Tested in CI on Python 3.10 to 3.14 and released to [PyPI](https://pypi.org/project/finbrain-mcp/) the same way.
 
 Also at FinBrain, automated trading systems for US equities and for crypto grid trading, licensed to clients from more than 15 countries.
+
+## Education
+
+- **MSc Quantitative Finance with Data Science** (Distinction), Birkbeck, University of London, 2024 to 2025
+- **BSc Electrical and Electronics Engineering**, Boğaziçi University, Istanbul, 2009 to 2014
 
 [LinkedIn](https://www.linkedin.com/in/ahmetsbilgin/)
