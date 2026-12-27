@@ -1,6 +1,6 @@
 # Ahmet Salim Bilgin
 
-Quantitative developer in London, working on market data, trading systems and market microstructure research. I like building things end to end, from collecting the data and checking it against its source to the tools people use it through. Mostly in Python, and in Rust for NautilusTrader.
+Quantitative developer in London, working on market data, trading systems and market microstructure research.
 
 Before this, eight years founding and building FinBrain, an alternative data platform used in research by quantitative funds.
 
